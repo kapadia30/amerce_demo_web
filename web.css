@@ -1,0 +1,139 @@
+.cnt {
+            position: absolute;
+            margin-top: -30%;
+            text-align: center;
+            margin-left: 385px;
+            color: white;
+        }
+
+        .ctg-img-1 {
+            height: 140px;
+            width: 140px;
+        }
+
+        .mrq-img-1 {
+            height: 65px;
+            width: 6%;
+        }
+
+        .mrq {
+            margin-top: 18px;
+        }
+
+        .card-img {
+            height: 350px;
+        }
+
+        .star-icon {
+            color: #eaad00;
+            font-size: 10px;
+        }
+
+        .card-star-p {
+            margin: 0px;
+        }
+
+        .card-text-margin {
+            margin: 0px;
+        }
+
+        .span-color-circle {
+            height: 100px;
+            width: 100px;
+        }
+
+        .costm-say-img {
+            width: 60px;
+            height: 55px;
+        }
+
+        .footer-icon {
+            height: 40px;
+            width: 40px;
+            padding-top: 7px;
+        }
+
+        .fotter-search {
+            height: 44px;
+        }
+
+        .fotter-search-button {
+            width: 40px;
+            height: 40px;
+            margin-top: -71px;
+            margin-left: 187px;
+        }
+
+        .button-icon {
+            font-size: 25px;
+            margin-left: -8px;
+        }
+
+        @media (max-width: 480px) {
+            .cnt {
+                margin-left: 93px;
+                font-size: 10px;
+            }
+
+            .cnt-main-p-text {
+                margin-bottom: 0px;
+                margin-top: -14px;
+                font-size: 7px;
+            }
+
+            .cnt-main-text {
+                font-size: 18px !important;
+                margin-bottom: 1px;
+            }
+
+            .cnt-main-button {
+                font-size: 7px;
+                padding: 3px;
+                padding-left: 7px;
+                padding-right: 7px;
+            }
+
+            .costm-say-img {
+                width: 85px;
+                height: 70px;
+            }
+
+            .costm-say-img-div {
+                padding-top: 10px;
+            }
+
+            .costm-say-img-text {
+                margin-right: 28px;
+            }
+
+            .mrq-img-2 {
+                width: 20%;
+            }
+
+            .mrq-img-3 {
+                width: 30% !important;
+            }
+
+            .fotter-search-button {
+                margin-left: 292px;
+            }
+
+            .fotter-div-1 {
+                margin-left: 30px;
+                margin-bottom: 20px;
+            }
+
+            .fotter-div-2 {
+                margin-bottom: 20px;
+            }
+
+            .fotter-div-3 {
+                margin-bottom: 20px;
+            }
+
+            .fotter-div-4 {
+                margin-bottom: 20px;
+            }
+
+
+        }
